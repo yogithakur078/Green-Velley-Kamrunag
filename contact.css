@@ -1,0 +1,428 @@
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Beau+Rivage&display=swap');
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: "Aref Ruqaa", serif;
+background-color: #f9f9f9;
+}
+main{
+max-width: 1440px;
+width: 100%;
+}
+ 
+header {
+font-family: "Aref Ruqaa", serif;
+background-color: #eaf3ea;
+color: #0b5a3f;
+padding: 10px;
+text-align: center;
+}
+ 
+.menu-toggle {
+display: none;  
+font-size: 30px;
+color: white;
+cursor: pointer;
+user-select: none;
+}
+
+nav {
+background: linear-gradient(45deg, #0b7a4a, #4caf50);
+padding: 12px;
+text-align: center;
+display: flex;
+justify-content: center;
+flex-wrap: no-wrap;
+position: sticky;
+top: 0;
+z-index: 1000;
+transform: translateX(0);
+transition: transform 0.4s ease-in-out;
+}
+nav a {
+font-family: "Aref Ruqaa", serif;
+color: white;
+text-decoration: none;
+margin: 0 15px;
+font-weight: bold;
+transition: all 0.3s ease;
+padding: 3px 8px;
+border-radius: 6px;
+}
+nav a:hover {
+background: #fb4949eb;
+color: #fff;
+transition: all 0.3s ease;
+}
+
+.top-menu {
+width: 40%;
+padding: 12px 40px;
+background: linear-gradient(to right, #48e367, #ffffff00);
+display: flex;
+gap: 40px;
+ 
+z-index: 1000;
+}
+
+.top-menu a{
+text-decoration:none;
+color:#000000;
+font-size:18px;
+font-weight:500;
+}
+
+.contact-section{
+    text-align:center;
+    padding:40px 0;
+}
+
+.top-title{
+    position:relative;
+}
+
+ 
+
+.top-title p{
+    position: absolute;
+    top: 40%;
+    left: 51%;
+    transform: translate(-50%, -50%);
+    color: #fff2f2;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.cards{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:40px;
+    justify-items:center;
+}
+
+.middle-card{
+    grid-column: span 2;
+}
+
+.card{
+    background:white;
+    width:100%;
+    max-width:380px;
+    padding:25px 10px;
+    border-radius:10px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.2);
+}
+
+.card h3{
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.icon{
+    font-size:55px;
+    margin-top:10px;
+}
+
+.visit-btn{
+padding: 6px 10px;
+background-color: rgba(4, 185, 0, 1);
+color: rgba(255, 255, 255, 1);  
+font-size: 25px;
+border-radius: 5px;
+font-family: "Aref Ruqaa", serif;
+border: none;
+display: block;
+margin: 20px auto 0;
+}
+
+.visit-btn:hover{
+    scale:1.05;
+}
+
+
+.request-box{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+    background:#cfeecd;
+    padding:40px 20px;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-between;
+ 
+    gap:40px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.left-text{
+    width:50%;
+    text-align:center;
+}
+
+.left-text h2{
+    font-size:35px;
+    margin-bottom:10px;
+    font-weight: 600;
+}
+
+.left-text p{
+    font-size:20px;
+    line-height:24px;
+}
+
+.right-form{
+    width:50%;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.right-form input,
+.right-form textarea{
+    width:80%;
+    padding:8px 10px;
+    border-radius:8px;
+    border:none;
+    outline:none;
+    font-size:14px;
+font-family: "Aref Ruqaa", serif;
+}
+
+ .right-form button{
+padding: 6px 10px;
+background-color: rgba(4, 185, 0, 1);
+color: rgba(255, 255, 255, 1);  
+font-size: 25px;
+border-radius: 5px;
+font-family: "Aref Ruqaa", serif;
+border: none;
+display: block;
+margin: 20px auto 0;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+    
+.footer{
+background-color: #eaf3ea;
+  padding:50px 0 10px;
+ font-family: "Aref Ruqaa", serif;
+}
+
+.footer-container{
+  width:90%;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:40px;
+}
+.footer-left {
+    text-align: center;
+}
+ 
+.footer-left .logo{
+  width:100px;
+  height:auto;
+ 
+}
+
+.brand-name{
+  font-size:28px;
+  margin:0;
+ 
+}
+
+.tagline{
+  margin-top:5px;
+}
+ 
+.footer-right{
+  text-align:right;
+  margin: auto 10px;
+}
+
+.footer-nav{
+  list-style:none;
+  padding:0;
+}
+
+.footer-nav li{
+  display:inline-block;
+  margin-left:20px;
+}
+
+.footer-nav a{
+  text-decoration:none;
+  font-size:16px;
+  transition:.3s;
+   color: black;
+}
+
+.footer-nav a:hover{
+  color:#00ffaa;
+}
+
+.footer-links{
+  margin-top:10px;
+}
+
+.footer-links a{
+  margin-left:15px;
+  text-decoration:none;
+  font-size:14px;
+  color: black;
+}
+
+ 
+.social{
+  margin-top:15px;
+}
+
+.social a{
+  margin-left:10px;
+  font-size:20px;
+  transition:.3s;
+ color: black;
+}
+
+.copyright{
+  text-align:center;
+  margin-top:30px;
+  border-top:1px solid rgba(255,255,255,0.1);
+  padding-top:10px;
+}
+
+
+@media (max-width:1024px){
+
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 10px;
+    color: black;
+  }
+
+  header {
+    position: relative;
+  }
+
+  nav {
+    display: flex;                 
+    flex-direction: column;
+    width: 100%;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    max-height: 0;                
+    overflow: hidden;
+    opacity: 0;
+    text-align: left;
+    pointer-events: none;          
+    transform: translateY(-10px);
+    transition:
+      max-height 0.4s ease,
+      opacity 0.3s ease,
+      transform 0.3s ease;
+  }
+
+  nav.active {
+  max-height: 400px;          
+    opacity: 1;
+    pointer-events: auto;          
+    transform: translateY(0);
+  }
+  .footer-container {
+    flex-wrap: nowrap;
+    gap: 0;
+  }
+
+}
+
+@media(max-width:768px){
+.request-box {
+   flex-direction: column;
+ 
+}
+.left-text {
+width: auto;
+}
+.right-form {
+ width: auto;
+}
+
+
+    .footer {
+    padding: 10px;
+  }
+
+  .footer-container {
+    display: block;
+  }
+
+  .brand-name {
+    font-size: 20px;
+  }
+
+  .footer-right {
+
+    margin: 20px 10px 0 0;
+  }
+
+  .footer-links {
+    margin-top: auto;
+  }
+
+  .copyright {
+    margin-top: auto;
+  }
+
+}
+@media (max-width:480px){
+ 
+.top-menu {
+    width: auto;
+}
+
+.cards {
+display: flex;
+flex-direction: column;
+justify-content: center;
+}
+.left-text h2 {
+    font-size: 20px;
+ 
+}
+.left-text p {
+    font-size: 15px;
+ 
+}
+
+
+
+  
+  .footer-right {
+    text-align: center;
+  }
+
+  .footer-nav li {
+    margin-left: 10px;
+  }
+
+  .footer-links a {
+    margin-left: 5px;
+    font-size: 10px;
+  }
+
+
+
+}

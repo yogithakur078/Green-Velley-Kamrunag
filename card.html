@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green velley kamrunag</title>
+     <link rel="stylesheet" href="shop.css">
+ 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
+integrity="sha512-+…" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style> 
+.cart-section{
+  background:#f6f7ff;
+  padding:40px 0;
+}
+
+.cart-box{
+  width:80%;
+  margin:auto;
+  background:white;
+  border-radius:12px;
+  padding:25px;
+  border:1px solid #ddd;
+}
+
+.cart-head{
+  display:flex;
+  justify-content:space-between;
+  font-size:20px;
+}
+
+.cart-item{
+  display:grid;
+  grid-template-columns: 160px auto 100px;
+  gap:20px;
+  align-items:flex-start;
+  margin-top:15px;
+}
+
+.cart-item img{
+  width:160px;
+  height:130px;
+  border-radius:10px;
+  object-fit:cover;
+}
+
+.item-details h2{
+  margin:0 0 5px;
+}
+
+.item-details p{
+  font-size:13px;
+  margin-bottom:15px;
+}
+
+.actions{
+  display:flex;
+  gap:8px;
+}
+
+.actions select,
+.actions button{
+  padding:6px 10px;
+  font-size:13px;
+  border-radius:4px;
+  border:1px solid #aaa;
+  background:white;
+  cursor:pointer;
+   white-space: nowrap;
+  min-width: max-content;  
+  font-family: "Aref Ruqaa", serif;
+}
+
+.price{
+  font-size:18px;
+  text-align:right;
+}
+
+.sub-total{
+  text-align:right;
+  margin-top:10px;
+}
+
+.checkout-btn{
+padding: 4px 10px;
+background-color: rgba(4, 185, 0, 1);
+color: rgba(255, 255, 255, 1);  
+font-size: 16px;
+border-radius: 5px;
+font-family: "Aref Ruqaa", serif;
+border: none;
+display: block;
+margin: 20px auto 0;
+}
+
+
+
+
+
+.checkout-section{
+  background:#f6f7ff;
+  padding:30px 0;
+}
+
+.checkout-header{
+  background:linear-gradient(to right,#7bd393,#c7f0ff);
+  padding:8px 15px;
+  display:flex;
+  justify-content:space-between;
+  width:95%;
+  margin:auto;
+  border-top-left-radius:8px;
+  border-top-right-radius:8px;
+  border:1px solid #ddd;
+}
+
+.back-btn{
+  text-decoration:none;
+  color:black;
+}
+
+.checkout-box{
+  width:95%;
+  margin:auto;
+  background:#fff;
+  border:1px solid #ddd;
+  border-bottom-left-radius:10px;
+  border-bottom-right-radius:10px;
+  padding:25px;
+}
+
+h3{
+  font-weight:500;
+  margin:10px 0;
+}
+
+.form-area input{
+  width:250px;
+  display:block;
+  margin-bottom:8px;
+  padding:6px;
+  border-radius:5px;
+  border:1px solid #ccc;
+}
+
+.divider{
+  text-align:center;
+  margin:10px 0;
+}
+
+.pickup-box{
+  display:flex;
+  gap:10px;
+}
+
+.pickup-box input,
+.pickup-box select{
+  padding:6px;
+  border-radius:5px;
+  border:1px solid #aaa;
+}
+
+.address,
+.map{
+  text-align:center;
+  margin-top:8px;
+}
+
+.confirm-btn{
+  display:block;
+  margin:25px auto 5px;
+  padding:10px 35px;
+  border:none;
+  border-radius:25px;
+  background:green;
+  color:white;
+  font-size:18px;
+  cursor:pointer;
+}
+
+
+@media (max-width: 1024px) {
+
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 10px;
+    color: black;
+  }
+
+  header {
+    position: relative;
+  }
+
+    nav {
+    display: flex;                 
+    flex-direction: column;
+    width: 100%;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    max-height: 0;                
+    overflow: hidden;
+    opacity: 0;
+    text-align: left;
+    pointer-events: none;          
+    transform: translateY(-10px);
+    transition:
+      max-height 0.4s ease,
+      opacity 0.3s ease,
+      transform 0.3s ease;
+  }
+
+  nav.active {
+  max-height: 400px;          
+    opacity: 1;
+    pointer-events: auto;          
+    transform: translateY(0);
+  }
+.footer-container {
+    flex-wrap: nowrap;
+    gap: 0;
+  }
+}
+
+
+
+
+
+@media (max-width: 768px) {
+
+.cart-box {
+    width: auto;
+}
+ 
+.cart-head {
+    font-size: 14px;
+}
+.price {
+    font-size: 15px;
+ text-align: start;
+}
+.actions select, .actions button {
+    padding: 1px 3px;
+    font-size: 10px;
+}
+
+.cart-item {
+ 
+    grid-template-columns: 157px auto 62px;
+    }
+
+
+
+
+
+  .footer {
+    padding: 10px;
+  }
+
+  .footer-container {
+    display: block;
+  }
+
+  .brand-name {
+    font-size: 20px;
+  }
+
+  .footer-right {
+
+    margin: 20px 10px 0 0;
+  }
+
+  .footer-links {
+    margin-top: auto;
+  }
+
+  .copyright {
+    margin-top: auto;
+  }
+}
+   
+@media (max-width: 480px) {
+
+.cart-item img {
+    width: 100px;
+    height: 110px;
+ 
+}
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 100px auto  auto;
+    gap: 10px;
+}
+
+.item-details h2 {
+
+    font-size: smaller;
+}
+
+.item-details p {
+    font-size: 10px;
+ 
+}
+
+    .actions select, .actions button {
+        padding: 0px 3px;
+        font-size: 7px;
+    }
+
+.pickup-box {
+    flex-direction: column;
+}
+
+.address, .map {
+    text-align: center;
+    margin-top: 8px;
+    font-size: 11px;
+}
+    .cart-head {
+        font-size: 12px;
+    }
+    .price {
+        font-size: 11px;
+    }
+
+
+.checkout-btn {
+    font-size: 12px;
+
+}
+
+  
+  .footer-right {
+    text-align: center;
+  }
+
+  .footer-nav li {
+    margin-left: 10px;
+  }
+
+  .footer-links a {
+    margin-left: 5px;
+    font-size: 10px;
+  }
+
+}
+
+
+</style>
+</head>
+<body>
+    <main>
+       <header>
+    <img src="image/greenvelleylogo.png" alt="logo" height="150px" width="150px">
+	<h1>Green Velley Kamrunag</h1>
+    <p> Organic & Handmade Products  🌱</p>
+	 <div class="cart">
+      🛒 Cart: <span id="cart-count">0</span> items
+    </div>
+     <div class="menu-toggle" id="menu-toggle">☰</div>
+  </header>
+<nav class="navbar" id="nav-links">
+    <a href="index.html">Home</a>
+    <a href="shop.html"  >Shop</a>
+    <a href="blog.html"  >Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="#SignUp" id="signup-btn">Sign Up</a>
+  
+</nav>
+
+<div class="top-menu">
+  Shop  <a href="shop.html"> < Back </a>
+ 
+</div>
+ <section class="cart-section">
+  <div class="cart-box">
+
+    <div class="cart-head">
+      <h3>Items Added to Your Basket</h3>
+      <span>Price</span>
+    </div>
+
+    <hr>
+
+    <div class="cart-item">
+
+      <img src="image/egg.png" alt="">
+
+      <div class="item-details">
+        <h2>Raw Eggs</h2>
+        <p>
+          Richer taste from fresher eggs and supporting happy chickens
+          that’s the farm fresh egg appeal!
+        </p>
+
+        <div class="actions">
+          <select>
+            <option>Qty: 1</option>
+            <option>Qty: 2</option>
+            <option>Qty: 3</option>
+          </select>
+
+          <button class="delete">Delete</button>
+          <button class="save">Save for later</button>
+        </div>
+      </div>
+
+      <div class="price">
+        $6.00
+      </div>
+
+    </div>
+ <hr style="margin-top:8px; ">
+
+    <div class="sub-total">
+      Sub Total: $6.00
+    </div>
+
+    <button class="checkout-btn">
+      Proceed To Check Out
+    </button>
+
+  </div>
+</section>
+
+
+
+
+<section class="checkout-section">
+
+  <div class="checkout-header">
+    <span>Check Out ( 1 Item )</span>
+    <a href="#" class="back-btn">< Back</a>
+  </div>
+
+  <div class="checkout-box">
+
+    <hr>
+
+    <h3>Shipping Address</h3>
+
+    <div class="form-area">
+      <input type="text" placeholder="Address">
+      <input type="text" placeholder="City">
+      <input type="text" placeholder="Zip code">
+      <input type="text" placeholder="Phone Number">
+    </div>
+
+    <div class="divider">
+      <span>— or —</span>
+    </div>
+
+    <h3>Pick your Order at Location</h3>
+
+    <div class="pickup-box">
+      <input type="date">
+      <select>
+        <option>Select time slot availability</option>
+        <option>9AM - 11AM</option>
+        <option>11AM - 1PM</option>
+        <option>2PM - 4PM</option>
+      </select>
+    </div>
+
+    <p class="address">
+      Farm Address: 425 Kalana Ave, Morgan Hill CA 95037
+    </p>
+
+    <p class="map">
+      Maps Link: Https://Maps.App.Goo.Gl/W7hXcLzhGVCkHnR18
+    </p>
+
+    <hr>
+
+    <button class="confirm-btn">Confirm Order</button>
+
+  </div>
+
+</section>
+
+ <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-left">
+      <img src="image/greenvelleylogo.png" alt="Uppervelly Logo" class="logo">
+      <h2 class="brand-name">Upper Velly Kamrunag</h2>
+     
+    </div>
+    <div class="footer-right">
+      <ul class="footer-nav">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+        
+      </ul>
+
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Disclaimer</a>
+      </div>
+
+      <div class="social">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="copyright">
+    <hr>
+    © 2025 Uppervelly Kamrunag | All Rights Reserved
+  </div>
+</footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
